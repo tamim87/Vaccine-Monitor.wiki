@@ -1,5 +1,7 @@
 project proposal:
-[Vaccine Monitor Proposal Java.docx](https://github.com/tamim87/Vaccine-Monitor/files/15365931/Vaccine.Monitor.Proposal.Java.docx)
+[Vaccine Monitor Proposal Java.docx](https://github.com/tamim87/Vaccine-Monitor/files/15365950/Vaccine.Monitor.Proposal.Java.docx)
+| 
+[Vaccine Monitor Proposal Java.pdf](https://github.com/tamim87/Vaccine-Monitor/files/15365951/Vaccine.Monitor.Proposal.Java.pdf)
 
 
 report doc:
